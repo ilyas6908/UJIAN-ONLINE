@@ -1,11 +1,9 @@
 {
-  "id": "./cbt-bahasa-indonesia-spensago",
-  "name": "CBT Bahasa Indonesia — SMPN 1 Gondang Kab. Mojokerto",
+  "id": "./cbt-spensago",
+  "name": "CBT & LJK Multi-Mapel SMPN 1 Gondang",
   "short_name": "CBT Spensago",
   "start_url": "./index.html",
-  "scope": "./",
   "display": "standalone",
-  "orientation": "any",
   "background_color": "#0b1120",
   "theme_color": "#0b1120",
   "icons": [
@@ -18,11 +16,6 @@
       "src": "./icon-512.png",
       "sizes": "512x512",
       "type": "image/png"
-    },
-    {
-      "src": "./icon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml"
     }
   ]
 }
