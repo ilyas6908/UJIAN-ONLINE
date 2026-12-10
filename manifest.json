@@ -1,0 +1,49 @@
+{
+  "id": "./cbt-bahasa-indonesia-spensago",
+  "name": "CBT Bahasa Indonesia — SMPN 1 Gondang Kab. Mojokerto",
+  "short_name": "CBT Spensago",
+  "description": "Sistem Ujian Online CBT, Bank Soal Kemendiknas, Kisi-Kisi A4, Koreksi LJK & Analisis Pembelajaran SMPN 1 Gondang Kabupaten Mojokerto.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "window-controls-overlay",
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "any",
+  "background_color": "#0b1120",
+  "theme_color": "#0b1120",
+  "lang": "id",
+  "categories": [
+    "education",
+    "productivity"
+  ],
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
