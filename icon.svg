@@ -1,17 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
-  <defs>
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#10b981" stop-opacity="0.26" />
-      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0.26" />
-    </linearGradient>
-    <linearGradient id="strokeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#10b981" />
-      <stop offset="100%" stop-color="#38bdf8" />
-    </linearGradient>
-  </defs>
-  <rect width="512" height="512" rx="108" fill="#0b1120" />
-  <rect x="34" y="34" width="444" height="444" rx="82" fill="url(#bgGrad)" stroke="url(#strokeGrad)" stroke-width="14" />
-  <text x="256" y="226" text-anchor="middle" dominant-baseline="middle" fill="#34d399" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="146" letter-spacing="4">CBT</text>
-  <text x="256" y="342" text-anchor="middle" dominant-baseline="middle" fill="#f1f5f9" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="56" letter-spacing="3">SPENSAGO</text>
-  <text x="256" y="408" text-anchor="middle" dominant-baseline="middle" fill="#38bdf8" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="32" letter-spacing="2">B. INDONESIA</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><rect width="512" height="512" rx="108" fill="#0b1120"/><rect x="34" y="34" width="444" height="444" rx="82" fill="#10b981" fill-opacity="0.2" stroke="#10b981" stroke-width="14"/><text x="256" y="230" text-anchor="middle" fill="#34d399" font-family="Arial,sans-serif" font-weight="900" font-size="146">CBT</text><text x="256" y="345" text-anchor="middle" fill="#f1f5f9" font-family="Arial,sans-serif" font-weight="800" font-size="56">SPENSAGO</text></svg>
