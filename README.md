@@ -1,6 +1,6 @@
 # CBT Bahasa Indonesia — SMPN 1 Gondang Kabupaten Mojokerto
 
-**Versi Paket GitHub:** v2.5-2026-12-10 | **Total Bank Soal:** 252 Butir
+**Versi Paket GitHub:** v2.5-2026-12-10 | **Total Bank Soal:** 267 Butir
 
 ## Fitur Lengkap
 - Ujian Online CBT (PG, PGK, PGKK Tabel Kategori, BS, Isian, Esai) dengan pemulihan sesi otomatis & simpan hasil siswa.
